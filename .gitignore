@@ -44,7 +44,6 @@ app.*.map.json
 /android/app/profile
 /android/app/release
 
-.env
 
 # Gradle & Local Build Caches
 .gradle/
@@ -60,3 +59,5 @@ key.properties
 **/upload-keystore.jks
 
 
+config.bat
+node_modules
